@@ -1,0 +1,30 @@
+#pragma once
+
+#include "breaker.hpp"
+
+namespace plainroot::breaker {
+
+struct PickupRule {
+  Pickup id;
+  int rank;
+  int weight;
+  int unlock_stage;
+  bool harmful;
+  const char* sprite;
+};
+
+struct StageRule {
+  std::array<Pickup, 2> featured;
+  int weighted_slots;
+  int power_down_percent;
+  int max_power_downs;
+};
+
+inline constexpr PickupRule pickup_rules[] = {
+@pickup_rules@};
+inline constexpr StageRule stage_rules[] = {
+@stage_rules@};
+inline constexpr int brick_scores[] = {@brick_scores@};
+inline constexpr double break_seconds = @break_duration@ / 1000.0;
+
+}  // namespace plainroot::breaker

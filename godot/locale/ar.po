@@ -1,0 +1,158 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plainroot-breaker 0.1.0\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: Plainroot Games\n"
+"Language-Team: Plainroot Games\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Pause"
+msgstr "إيقاف مؤقت"
+
+msgid "Start"
+msgstr "ابدأ"
+
+msgid "Options"
+msgstr "الخيارات"
+
+msgid "High scores"
+msgstr "أعلى النتائج"
+
+msgid "Exit"
+msgstr "خروج"
+
+msgid "Paused"
+msgstr "اللعبة متوقفة مؤقتًا"
+
+msgid "Resume"
+msgstr "استئناف"
+
+msgid "Movement keys"
+msgstr "مفاتيح الحركة"
+
+msgid "Arrow keys"
+msgstr "مفاتيح الأسهم"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "System default"
+msgstr "لغة النظام"
+
+msgid "English"
+msgstr "الإنجليزية"
+
+msgid "Deutsch"
+msgstr "الألمانية"
+
+msgid "Русский"
+msgstr "الروسية"
+
+msgid "العربية"
+msgstr "العربية"
+
+msgid "עברית"
+msgstr "العبرية"
+
+msgid "Unable to save options."
+msgstr "تعذر حفظ الخيارات."
+
+msgid "Back"
+msgstr "رجوع"
+
+msgid "Game over"
+msgstr "انتهت اللعبة"
+
+#, c-format
+msgid "Final score: %s"
+msgstr "النتيجة النهائية: %s"
+
+msgid "Player name"
+msgstr "اسم اللاعب"
+
+msgid "Save score"
+msgstr "احفظ النتيجة"
+
+msgid "Main menu"
+msgstr "القائمة الرئيسية"
+
+msgid "Play again"
+msgstr "العب مجددًا"
+
+msgid "This score did not make the top 10."
+msgstr "لم تدخل هذه النتيجة ضمن أفضل عشر نتائج."
+
+msgid "Enter a valid player name."
+msgstr "أدخل اسم لاعب صالحًا."
+
+msgid "Unable to save the score."
+msgstr "تعذر حفظ النتيجة."
+
+msgid "Unable to load scores."
+msgstr "تعذر تحميل النتائج."
+
+msgid "No scores yet."
+msgstr "لا توجد نتائج حتى الآن."
+
+msgid "Rank"
+msgstr "المركز"
+
+msgid "Player"
+msgstr "اللاعب"
+
+msgid "Score"
+msgstr "النقاط"
+
+msgid "Break the circuit bricks and clear all eight stages."
+msgstr "حطّم قطع الدائرة واجتز المراحل الثماني."
+
+msgid "Move with the arrow keys or point at the board."
+msgstr "حرّك المضرب بمفاتيح الأسهم أو بالمؤشر على اللوحة."
+
+msgid "Move with A and D or point at the board."
+msgstr "حرّك المضرب بالمفتاحين A وD أو بالمؤشر على اللوحة."
+
+msgid "Space or click to serve"
+msgstr "اضغط المسافة أو انقر لإطلاق الكرة"
+
+msgid "Circuit cleared"
+msgstr "اكتملت الدائرة"
+
+#, c-format
+msgid "Score: %s"
+msgstr "النقاط: %s"
+
+#, c-format
+msgid "Stage: %s"
+msgstr "المرحلة: %s"
+
+#, c-format
+msgid "Lives: %s"
+msgstr "الأرواح: %s"
+
+msgid "Signal Check"
+msgstr "فحص الإشارة"
+
+msgid "Relay Bank"
+msgstr "مجموعة المرحّلات"
+
+msgid "Core Socket"
+msgstr "مقبس النواة"
+
+msgid "Bypass"
+msgstr "مسار التجاوز"
+
+msgid "Split Bus"
+msgstr "الناقل المنقسم"
+
+msgid "Filter Bank"
+msgstr "مجموعة المرشّحات"
+
+msgid "Backplane"
+msgstr "اللوحة الخلفية"
+
+msgid "Mainboard"
+msgstr "اللوحة الأم"

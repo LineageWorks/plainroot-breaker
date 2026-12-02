@@ -1,0 +1,233 @@
+{
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "sprites": {
+    "brick-anchor": {
+      "width": 96,
+      "height": 32
+    },
+    "brick-1hp": {
+      "width": 96,
+      "height": 32
+    },
+    "brick-2hp": {
+      "width": 96,
+      "height": 32
+    },
+    "brick-3hp": {
+      "width": 96,
+      "height": 32
+    },
+    "paddle": {
+      "width": 112,
+      "height": 22
+    },
+    "paddle-wide": {
+      "width": 152,
+      "height": 22
+    },
+    "ball": {
+      "width": 20,
+      "height": 20
+    },
+    "power-spread": {
+      "width": 32,
+      "height": 32
+    },
+    "power-split": {
+      "width": 32,
+      "height": 32
+    },
+    "power-buffer": {
+      "width": 32,
+      "height": 32
+    },
+    "power-dampener": {
+      "width": 32,
+      "height": 32
+    },
+    "power-latch": {
+      "width": 32,
+      "height": 32
+    },
+    "power-surge": {
+      "width": 32,
+      "height": 32
+    },
+    "power-bridge": {
+      "width": 32,
+      "height": 32
+    },
+    "power-ground-rail": {
+      "width": 32,
+      "height": 32
+    },
+    "effect-ground-rail": {
+      "width": 96,
+      "height": 15
+    },
+    "brick-break-0": {
+      "width": 48,
+      "height": 48
+    },
+    "brick-break-1": {
+      "width": 48,
+      "height": 48
+    },
+    "brick-break-2": {
+      "width": 48,
+      "height": 48
+    },
+    "brick-break-3": {
+      "width": 48,
+      "height": 48
+    },
+    "launcher": {
+      "width": 64,
+      "height": 64
+    },
+    "board-cell": {
+      "width": 32,
+      "height": 32
+    },
+    "power-power-shortage": {
+      "width": 32,
+      "height": 32
+    },
+    "power-flux-magnet": {
+      "width": 32,
+      "height": 32
+    },
+    "power-score-fuse": {
+      "width": 32,
+      "height": 32
+    },
+    "power-pierce": {
+      "width": 32,
+      "height": 32
+    },
+    "power-repair-kit": {
+      "width": 32,
+      "height": 32
+    },
+    "power-pinch": {
+      "width": 32,
+      "height": 32
+    },
+    "power-drag": {
+      "width": 32,
+      "height": 32
+    },
+    "power-power-boost": {
+      "width": 32,
+      "height": 32
+    },
+    "power-signal-loss": {
+      "width": 32,
+      "height": 32
+    },
+    "power-brownout": {
+      "width": 32,
+      "height": 32
+    }
+  },
+  "bricks": [
+    {
+      "sprite": "brick-1hp",
+      "hitPoints": 1,
+      "score": 100,
+      "breakable": true
+    },
+    {
+      "sprite": "brick-2hp",
+      "hitPoints": 2,
+      "score": 225,
+      "breakable": true
+    },
+    {
+      "sprite": "brick-3hp",
+      "hitPoints": 3,
+      "score": 400,
+      "breakable": true
+    },
+    {
+      "sprite": "brick-anchor",
+      "hitPoints": null,
+      "score": 0,
+      "breakable": false
+    }
+  ],
+  "breakAnimation": [
+    {
+      "sprite": "brick-break-0",
+      "durationMs": 35
+    },
+    {
+      "sprite": "brick-break-1",
+      "durationMs": 35
+    },
+    {
+      "sprite": "brick-break-2",
+      "durationMs": 35
+    },
+    {
+      "sprite": "brick-break-3",
+      "durationMs": 35
+    }
+  ],
+  "powerUps": [
+    {
+      "id": "spread",
+      "sprite": "power-spread",
+      "durationMs": 10000,
+      "paddle": "paddle-wide"
+    },
+    {
+      "id": "split",
+      "sprite": "power-split",
+      "maxBalls": 3
+    },
+    {
+      "id": "buffer",
+      "sprite": "power-buffer",
+      "savedBalls": 1
+    }
+  ],
+  "prototypePowerUps": [
+    {
+      "id": "dampener",
+      "sprite": "power-dampener",
+      "durationMs": 8000,
+      "speedMultiplier": 0.75
+    },
+    {
+      "id": "latch",
+      "sprite": "power-latch",
+      "charges": 1,
+      "maxHeldOrbs": 1
+    },
+    {
+      "id": "surge",
+      "sprite": "power-surge",
+      "charges": 2,
+      "damagePerHit": 2
+    },
+    {
+      "id": "bridge",
+      "sprite": "power-bridge",
+      "charges": 1,
+      "adjacentDamage": 1,
+      "neighborhood": "orthogonal"
+    },
+    {
+      "id": "ground-rail",
+      "sprite": "power-ground-rail",
+      "effectSprite": "effect-ground-rail",
+      "charges": 1,
+      "priorityBefore": "buffer"
+    }
+  ],
+  "pickupProgression": "plainroot-breaker-pickup-progression-v3.json"
+}

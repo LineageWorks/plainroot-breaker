@@ -1,0 +1,158 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plainroot-breaker 0.1.0\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: Plainroot Games\n"
+"Language-Team: Plainroot Games\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Pause"
+msgstr "השהיה"
+
+msgid "Start"
+msgstr "התחלה"
+
+msgid "Options"
+msgstr "אפשרויות"
+
+msgid "High scores"
+msgstr "טבלת שיאים"
+
+msgid "Exit"
+msgstr "יציאה"
+
+msgid "Paused"
+msgstr "המשחק מושהה"
+
+msgid "Resume"
+msgstr "המשך"
+
+msgid "Movement keys"
+msgstr "מקשי תנועה"
+
+msgid "Arrow keys"
+msgstr "מקשי חצים"
+
+msgid "Language"
+msgstr "שפה"
+
+msgid "System default"
+msgstr "ברירת מחדל של המערכת"
+
+msgid "English"
+msgstr "אנגלית"
+
+msgid "Deutsch"
+msgstr "גרמנית"
+
+msgid "Русский"
+msgstr "רוסית"
+
+msgid "العربية"
+msgstr "ערבית"
+
+msgid "עברית"
+msgstr "עברית"
+
+msgid "Unable to save options."
+msgstr "לא ניתן לשמור את האפשרויות."
+
+msgid "Back"
+msgstr "חזרה"
+
+msgid "Game over"
+msgstr "המשחק הסתיים"
+
+#, c-format
+msgid "Final score: %s"
+msgstr "ניקוד סופי: %s"
+
+msgid "Player name"
+msgstr "שם השחקן"
+
+msgid "Save score"
+msgstr "שמירת התוצאה"
+
+msgid "Main menu"
+msgstr "תפריט ראשי"
+
+msgid "Play again"
+msgstr "לשחק שוב"
+
+msgid "This score did not make the top 10."
+msgstr "התוצאה לא נכנסה לעשירייה הראשונה."
+
+msgid "Enter a valid player name."
+msgstr "יש להזין שם שחקן תקין."
+
+msgid "Unable to save the score."
+msgstr "לא ניתן לשמור את התוצאה."
+
+msgid "Unable to load scores."
+msgstr "לא ניתן לטעון את התוצאות."
+
+msgid "No scores yet."
+msgstr "אין עדיין תוצאות."
+
+msgid "Rank"
+msgstr "מקום"
+
+msgid "Player"
+msgstr "שחקן"
+
+msgid "Score"
+msgstr "ניקוד"
+
+msgid "Break the circuit bricks and clear all eight stages."
+msgstr "שברו את לבני המעגל ועברו את כל שמונת השלבים."
+
+msgid "Move with the arrow keys or point at the board."
+msgstr "הזיזו את המחבט בעזרת מקשי החצים או המצביע."
+
+msgid "Move with A and D or point at the board."
+msgstr "הזיזו את המחבט בעזרת A ו־D או המצביע."
+
+msgid "Space or click to serve"
+msgstr "לחצו רווח או לחצו על הלוח כדי להגיש"
+
+msgid "Circuit cleared"
+msgstr "המעגל הושלם"
+
+#, c-format
+msgid "Score: %s"
+msgstr "ניקוד: %s"
+
+#, c-format
+msgid "Stage: %s"
+msgstr "שלב: %s"
+
+#, c-format
+msgid "Lives: %s"
+msgstr "חיים: %s"
+
+msgid "Signal Check"
+msgstr "בדיקת אות"
+
+msgid "Relay Bank"
+msgstr "מערך ממסרים"
+
+msgid "Core Socket"
+msgstr "תושבת ליבה"
+
+msgid "Bypass"
+msgstr "מעקף"
+
+msgid "Split Bus"
+msgstr "אפיק מפוצל"
+
+msgid "Filter Bank"
+msgstr "מערך מסננים"
+
+msgid "Backplane"
+msgstr "לוח אחורי"
+
+msgid "Mainboard"
+msgstr "לוח אם"

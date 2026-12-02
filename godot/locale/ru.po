@@ -1,0 +1,158 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plainroot-breaker 0.1.0\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: Plainroot Games\n"
+"Language-Team: Plainroot Games\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Start"
+msgstr "Начать"
+
+msgid "Options"
+msgstr "Настройки"
+
+msgid "High scores"
+msgstr "Таблица рекордов"
+
+msgid "Exit"
+msgstr "Выход"
+
+msgid "Paused"
+msgstr "Игра приостановлена"
+
+msgid "Resume"
+msgstr "Продолжить"
+
+msgid "Movement keys"
+msgstr "Клавиши движения"
+
+msgid "Arrow keys"
+msgstr "Клавиши со стрелками"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "System default"
+msgstr "Язык системы"
+
+msgid "English"
+msgstr "Английский"
+
+msgid "Deutsch"
+msgstr "Немецкий"
+
+msgid "Русский"
+msgstr "Русский"
+
+msgid "العربية"
+msgstr "Арабский"
+
+msgid "עברית"
+msgstr "Иврит"
+
+msgid "Unable to save options."
+msgstr "Не удалось сохранить настройки."
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Game over"
+msgstr "Игра окончена"
+
+#, c-format
+msgid "Final score: %s"
+msgstr "Итоговый счёт: %s"
+
+msgid "Player name"
+msgstr "Имя игрока"
+
+msgid "Save score"
+msgstr "Сохранить результат"
+
+msgid "Main menu"
+msgstr "Главное меню"
+
+msgid "Play again"
+msgstr "Играть снова"
+
+msgid "This score did not make the top 10."
+msgstr "Этот результат не вошёл в десятку лучших."
+
+msgid "Enter a valid player name."
+msgstr "Введите допустимое имя игрока."
+
+msgid "Unable to save the score."
+msgstr "Не удалось сохранить результат."
+
+msgid "Unable to load scores."
+msgstr "Не удалось загрузить результаты."
+
+msgid "No scores yet."
+msgstr "Результатов пока нет."
+
+msgid "Rank"
+msgstr "Место"
+
+msgid "Player"
+msgstr "Игрок"
+
+msgid "Score"
+msgstr "Счёт"
+
+msgid "Break the circuit bricks and clear all eight stages."
+msgstr "Разбивайте блоки схемы и пройдите все восемь этапов."
+
+msgid "Move with the arrow keys or point at the board."
+msgstr "Двигайте платформу клавишами со стрелками или указателем."
+
+msgid "Move with A and D or point at the board."
+msgstr "Двигайте платформу клавишами A и D или указателем."
+
+msgid "Space or click to serve"
+msgstr "Пробел или щелчок для подачи"
+
+msgid "Circuit cleared"
+msgstr "Схема пройдена"
+
+#, c-format
+msgid "Score: %s"
+msgstr "Счёт: %s"
+
+#, c-format
+msgid "Stage: %s"
+msgstr "Этап: %s"
+
+#, c-format
+msgid "Lives: %s"
+msgstr "Жизни: %s"
+
+msgid "Signal Check"
+msgstr "Проверка сигнала"
+
+msgid "Relay Bank"
+msgstr "Блок реле"
+
+msgid "Core Socket"
+msgstr "Разъём ядра"
+
+msgid "Bypass"
+msgstr "Обход"
+
+msgid "Split Bus"
+msgstr "Разделённая шина"
+
+msgid "Filter Bank"
+msgstr "Блок фильтров"
+
+msgid "Backplane"
+msgstr "Объединительная плата"
+
+msgid "Mainboard"
+msgstr "Материнская плата"

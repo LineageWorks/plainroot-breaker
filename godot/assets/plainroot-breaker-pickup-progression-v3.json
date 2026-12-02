@@ -1,0 +1,250 @@
+{
+  "rankWeights": {
+    "1": 6,
+    "2": 3,
+    "3": 1
+  },
+  "pickups": [
+    {
+      "id": "spread",
+      "name": "Spread",
+      "polarity": "up",
+      "rank": 1,
+      "unlockStage": 1,
+      "effect": "Widens the paddle for 10 seconds. Repeated catches refresh the timer.",
+      "sprite": "power-spread"
+    },
+    {
+      "id": "power-shortage",
+      "name": "Power Shortage",
+      "polarity": "up",
+      "rank": 1,
+      "unlockStage": 2,
+      "effect": "Slows all orbs to 75% stage speed for 8 seconds. Repeated catches refresh the timer.",
+      "speedMultiplier": 0.75,
+      "durationMs": 8000,
+      "sprite": "power-power-shortage"
+    },
+    {
+      "id": "split",
+      "name": "Split",
+      "polarity": "up",
+      "rank": 2,
+      "unlockStage": 3,
+      "effect": "Adds one orb at a different angle, up to three active orbs.",
+      "sprite": "power-split"
+    },
+    {
+      "id": "buffer",
+      "name": "Buffer",
+      "polarity": "up",
+      "rank": 2,
+      "unlockStage": 4,
+      "effect": "Saves the next last-orb drain and returns one orb to the paddle. Holds one charge.",
+      "sprite": "power-buffer"
+    },
+    {
+      "id": "surge",
+      "name": "Surge",
+      "polarity": "up",
+      "rank": 2,
+      "unlockStage": 5,
+      "effect": "The next two breakable-brick impacts deal two damage each and still rebound. Anchors spend no charge.",
+      "sprite": "power-surge"
+    },
+    {
+      "id": "latch",
+      "name": "Latch",
+      "polarity": "up",
+      "rank": 1,
+      "unlockStage": 5,
+      "effect": "Catches the next returning orb for an aimed serve. Holds one orb and one charge.",
+      "sprite": "power-latch"
+    },
+    {
+      "id": "flux-magnet",
+      "name": "Flux Magnet",
+      "polarity": "up",
+      "rank": 1,
+      "unlockStage": 5,
+      "effect": "Draws beneficial falling pickups toward the paddle for 8 seconds. Power-downs fall straight.",
+      "sprite": "power-flux-magnet"
+    },
+    {
+      "id": "score-fuse",
+      "name": "Score Fuse",
+      "polarity": "up",
+      "rank": 2,
+      "unlockStage": 6,
+      "effect": "Adds 50% to the next five brick destruction scores, rounded down.",
+      "sprite": "power-score-fuse"
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "polarity": "up",
+      "rank": 3,
+      "unlockStage": 6,
+      "effect": "The next directly destroyed brick deals one damage to each orthogonally adjacent breakable brick. Collateral breaks score and release drops but cannot trigger another Bridge.",
+      "sprite": "power-bridge"
+    },
+    {
+      "id": "ground-rail",
+      "name": "Ground Rail",
+      "polarity": "up",
+      "rank": 2,
+      "unlockStage": 7,
+      "effect": "A rail across the lower playfield reflects the first orb that reaches it. Holds one charge and resolves before Buffer.",
+      "sprite": "power-ground-rail",
+      "effectSprite": "effect-ground-rail"
+    },
+    {
+      "id": "pierce",
+      "name": "Pierce",
+      "polarity": "up",
+      "rank": 3,
+      "unlockStage": 7,
+      "effect": "The next three breakable-brick impacts pass through and deal one damage. Anchors still reflect the orb and spend no charge. When paired with Surge, a hit spends one charge from each and deals two damage.",
+      "sprite": "power-pierce"
+    },
+    {
+      "id": "repair-kit",
+      "name": "Repair Kit",
+      "polarity": "up",
+      "rank": 3,
+      "unlockStage": 8,
+      "effect": "Restores one life up to the starting cap of three. Can appear at most once per run and is eligible only when a life is missing.",
+      "sprite": "power-repair-kit"
+    },
+    {
+      "id": "pinch",
+      "name": "Pinch",
+      "polarity": "down",
+      "rank": 1,
+      "unlockStage": 4,
+      "effect": "Narrows the paddle to 75% of its normal width for 6 seconds and ends Spread if active.",
+      "sprite": "power-pinch"
+    },
+    {
+      "id": "drag",
+      "name": "Drag",
+      "polarity": "down",
+      "rank": 1,
+      "unlockStage": 5,
+      "effect": "Reduces paddle movement speed to 75% for 6 seconds.",
+      "sprite": "power-drag"
+    },
+    {
+      "id": "power-boost",
+      "name": "Power Boost",
+      "polarity": "down",
+      "rank": 2,
+      "unlockStage": 6,
+      "effect": "Raises orb speed to 120% of stage speed for 6 seconds and ends Power Shortage if active.",
+      "speedMultiplier": 1.2,
+      "durationMs": 6000,
+      "sprite": "power-power-boost"
+    },
+    {
+      "id": "signal-loss",
+      "name": "Signal Loss",
+      "polarity": "down",
+      "rank": 2,
+      "unlockStage": 7,
+      "effect": "Halves points from the next three brick destructions, rounded down, and ends Score Fuse if active.",
+      "sprite": "power-signal-loss"
+    },
+    {
+      "id": "brownout",
+      "name": "Brownout",
+      "polarity": "down",
+      "rank": 3,
+      "unlockStage": 8,
+      "effect": "Ends active timed power-ups. The next beneficial catch still works normally.",
+      "sprite": "power-brownout"
+    }
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "name": "Signal Check",
+      "featured": [
+        "spread"
+      ],
+      "weightedSlots": 0,
+      "powerDownChancePercent": 0,
+      "maxPowerDownDrops": 0
+    },
+    {
+      "stage": 2,
+      "name": "Relay Bank",
+      "featured": [
+        "spread"
+      ],
+      "weightedSlots": 1,
+      "powerDownChancePercent": 0,
+      "maxPowerDownDrops": 0
+    },
+    {
+      "stage": 3,
+      "name": "Core Socket",
+      "featured": [
+        "split"
+      ],
+      "weightedSlots": 2,
+      "powerDownChancePercent": 0,
+      "maxPowerDownDrops": 0
+    },
+    {
+      "stage": 4,
+      "name": "Bypass",
+      "featured": [
+        "buffer"
+      ],
+      "weightedSlots": 3,
+      "powerDownChancePercent": 15,
+      "maxPowerDownDrops": 1
+    },
+    {
+      "stage": 5,
+      "name": "Split Bus",
+      "featured": [
+        "split"
+      ],
+      "weightedSlots": 4,
+      "powerDownChancePercent": 20,
+      "maxPowerDownDrops": 1
+    },
+    {
+      "stage": 6,
+      "name": "Filter Bank",
+      "featured": [
+        "spread"
+      ],
+      "weightedSlots": 5,
+      "powerDownChancePercent": 25,
+      "maxPowerDownDrops": 1
+    },
+    {
+      "stage": 7,
+      "name": "Backplane",
+      "featured": [
+        "buffer"
+      ],
+      "weightedSlots": 5,
+      "powerDownChancePercent": 30,
+      "maxPowerDownDrops": 2
+    },
+    {
+      "stage": 8,
+      "name": "Mainboard",
+      "featured": [
+        "split",
+        "buffer"
+      ],
+      "weightedSlots": 5,
+      "powerDownChancePercent": 33,
+      "maxPowerDownDrops": 2
+    }
+  ]
+}
