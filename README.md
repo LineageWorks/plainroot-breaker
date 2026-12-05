@@ -37,3 +37,10 @@ The artwork follows the active light or dark mode.
 The game includes English, German, Russian, Arabic, and Hebrew. Set
 `PLAINROOT_LOCALE` to override the System default language for a launch.
 Use `just --set fullscreen true run-breaker` to start fullscreen.
+
+## License
+
+The software is licensed under the [GNU General Public License](LICENSE),
+version 3 or any later version (`GPL-3.0-or-later`).
+Original Plainroot artwork is credited to Lineage Works under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
