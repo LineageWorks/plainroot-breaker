@@ -34,7 +34,7 @@ selects an eligible rank first, then a pickup in that rank. The
 library `plainroot-godot` supplies Plainroot theme tokens and preferences.
 The artwork follows the active light or dark mode.
 
-The game includes English, German, Russian, Arabic, and Hebrew. Set
+The game includes English, German, Italian, Russian, Arabic, and Hebrew. Set
 `PLAINROOT_LOCALE` to override the System default language for a launch.
 Use `just --set fullscreen true run-breaker` to start fullscreen.
 

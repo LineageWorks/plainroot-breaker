@@ -5,7 +5,7 @@ const Playfield := preload("res://playfield.gd")
 const GameMenu := preload("res://menu.gd")
 const GameTheme := preload("res://game_theme.gd")
 const GAME_ID := "breaker"
-const LANGUAGES := ["system", "en", "de", "ru", "ar", "he"]
+const LANGUAGES := ["system", "en", "de", "it", "ru", "ar", "he"]
 const KEY_SCHEMES := [[KEY_LEFT, KEY_RIGHT], [KEY_A, KEY_D]]
 
 enum Screen { TITLE, PLAYING, PAUSED, OPTIONS, FINISHED, HIGH_SCORES }
@@ -217,7 +217,7 @@ func _show_options() -> void:
 	movement_choice = menu.choice("Movement keys", ["Arrow keys", "A / D"], int(controls == "ad"))
 	movement_choice.item_selected.connect(_change_controls)
 	language_choice = menu.choice("Language",
-		["System default", "English", "Deutsch", "Русский", "العربية", "עברית"],
+		["System default", "English", "Deutsch", "Italiano", "Русский", "العربية", "עברית"],
 		LANGUAGES.find(language))
 	language_choice.item_selected.connect(_change_language)
 	save_status = menu.message("Unable to save options.")

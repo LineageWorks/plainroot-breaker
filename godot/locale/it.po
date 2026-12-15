@@ -1,0 +1,159 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plainroot-breaker 0.1.0\n"
+"PO-Revision-Date: 2026-12-09 11:26+0200\n"
+"Last-Translator: PlainrootDE contributors\n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Pause"
+msgstr "Pausa"
+
+msgid "Start"
+msgstr "Inizio"
+
+msgid "Options"
+msgstr "Opzioni"
+
+msgid "High scores"
+msgstr "Record"
+
+msgid "Exit"
+msgstr "Esci"
+
+msgid "Paused"
+msgstr "In pausa"
+
+msgid "Resume"
+msgstr "Riprendi"
+
+msgid "Movement keys"
+msgstr "Tasti di movimento"
+
+msgid "Arrow keys"
+msgstr "Tasti freccia"
+
+msgid "Language"
+msgstr "Linguaggio"
+
+msgid "System default"
+msgstr "Predefinita del sistema"
+
+msgid "English"
+msgstr "Inglese"
+
+msgid "Deutsch"
+msgstr "Tedesco"
+
+msgid "Русский"
+msgstr "Russo"
+
+msgid "العربية"
+msgstr "Arabo"
+
+msgid "עברית"
+msgstr "Ebraico"
+
+msgid "Unable to save options."
+msgstr "Impossibile salvare le opzioni."
+
+msgid "Back"
+msgstr "Indietro"
+
+msgid "Game over"
+msgstr "Partita terminata"
+
+#, c-format
+msgid "Final score: %s"
+msgstr "Punteggio finale: %s"
+
+msgid "Player name"
+msgstr "Nome del giocatore"
+
+msgid "Save score"
+msgstr "Salva punteggio"
+
+msgid "Main menu"
+msgstr "Menu principale"
+
+msgid "Play again"
+msgstr "Gioca ancora"
+
+msgid "This score did not make the top 10."
+msgstr "Questo punteggio non è entrato tra i primi 10."
+
+msgid "Enter a valid player name."
+msgstr "Inserisci un nome giocatore valido."
+
+msgid "Unable to save the score."
+msgstr "Impossibile salvare il punteggio."
+
+msgid "Unable to load scores."
+msgstr "Impossibile caricare i punteggi."
+
+msgid "No scores yet."
+msgstr "Ancora nessun punteggio."
+
+msgid "Rank"
+msgstr "Posizione"
+
+msgid "Player"
+msgstr "Lettore"
+
+msgid "Score"
+msgstr "Punteggio"
+
+msgid "Break the circuit bricks and clear all eight stages."
+msgstr "Rompi i mattoni del circuito e completa tutti e otto i livelli."
+
+msgid "Move with the arrow keys or point at the board."
+msgstr "Muoviti con i tasti freccia o punta sulla griglia."
+
+msgid "Move with A and D or point at the board."
+msgstr "Muoviti con A e D o punta sulla griglia."
+
+msgid "Space or click to serve"
+msgstr "Premi Spazio o fai clic per servire"
+
+msgid "Circuit cleared"
+msgstr "Circuito completato"
+
+#, c-format
+msgid "Score: %s"
+msgstr "Punteggio: %s"
+
+#, c-format
+msgid "Stage: %s"
+msgstr "Livello: %s"
+
+#, c-format
+msgid "Lives: %s"
+msgstr "Vite: %s"
+
+msgid "Signal Check"
+msgstr "Controllo del segnale"
+
+msgid "Relay Bank"
+msgstr "Banco relè"
+
+msgid "Core Socket"
+msgstr "Presa centrale"
+
+msgid "Bypass"
+msgstr "Bypass"
+
+msgid "Split Bus"
+msgstr "Bus diviso"
+
+msgid "Filter Bank"
+msgstr "Banco filtri"
+
+msgid "Backplane"
+msgstr "Piastra di fondo"
+
+msgid "Mainboard"
+msgstr "Scheda madre"
